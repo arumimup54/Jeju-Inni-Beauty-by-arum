@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: gainsboro;
+}
+
+.container {
+    max-width: 1080px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.header {
+    background-color: crimson;
+    color: white;
+    padding: 20px;
+}
+
+.header h2 
+{
+    margin-bottom: 7px;
+    font-size: 35px;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto
+}
+
+
+.navigasi ul
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: darkorange;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navigasi li 
+{
+    float: left;
+}
+
+.navigasi li a
+{
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.navigasi li a:hover 
+{
+    background-color: red;
+    transition-duration: 2s;
+}
+
+.banner 
+{
+    margin-bottom: 15px;
+}
+
+.banner img 
+{
+    display: block;
+    width: 100%;
+    height: 330px;
+}
+
+.kontak 
+{
+    border: 1px solid gainsboro;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.kontak h3 
+{
+    background-color: crimson;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 13px;
+}
+
+.kontak img 
+{
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.kontak p 
+{
+    margin-bottom: 10px;
+}
+
+.leftbar
+{
+    width: 250px;
+    margin-right: 10px;
+    float: left;
+}
+
+.content 
+{
+    width: 530px;
+    margin-right: 10px;
+    float: left;
+}
+
+.content h3 
+{
+    background: none;
+    color: crimson;
+    margin-bottom: 0;
+}
+
+.Tanggal-Posting 
+{
+    color: gray;
+    text-align: right;
+    font-size: 12px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.tombol 
+{
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    width: 120px;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.tombol:hover 
+{
+    background-color: black;
+    transition-duration: 2s;
+}
+
+.tombol-pesan 
+{
+    background-color: green;
+}
+
+.tombol-lengkap 
+{
+    background-color: darkorange;
+}
+
+.rightbar 
+{
+    width: 250px;
+    float: left;
+}
+
+.rightbar,.leftbar,.content 
+{
+    margin-bottom: 15px;
+}
+
+.footer 
+{
+    clear: both;
+    background-color: crimson;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.berita ul 
+{
+    list-style-type: none;
+}
+
+.berita ul li a 
+{
+    text-decoration: none;
+    display: block;
+    padding: 13px;
+    border-bottom: 1px solid gainsboro;
+    margin-bottom: 12px;
+    color: black;
+}
+
+.berita ul li a:hover 
+{
+    color: darkorange;
+    border-bottom: 5px double chocolate;
+    transition-duration: 2s;
+}
+
+/*untuk tablet*/
+@media screen and (max-width:1080px) 
+{
+    .container {
+        width: 100%;
+    }
+
+    .leftbar {
+        width: 25%;
+    }
+
+    .content {
+        width: 68%;
+        float: right;
+    }
+
+    .rightbar {
+        clear: both;
+        float: none;
+        width: 100%;
+    }
+}
+
+/*untuk android*/
+@media screen and (max-width:1080px) 
+{
+
+    .header h2,
+    .header p {
+        text-align: center;
+    }
+
+    .leftbar,
+    .rightbar,
+    .content {
+        float: none;
+        width: 100%;
+    }
+
+    .navigasi li {
+        float: none;
+    }
+}
